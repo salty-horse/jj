@@ -1,0 +1,11 @@
+"$schema" = "https://jj-vcs.github.io/jj/latest/config-schema.json"
+
+# Contains the common configuration for working on this repo.
+
+[revset-aliases]
+'trunk()' = 'main@origin'
+
+[fix.tools.rustfmt]
+command = ["rustfmt", "+nightly"]
+patterns = ["glob:**/*.rs"]
+

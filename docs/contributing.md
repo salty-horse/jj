@@ -195,14 +195,6 @@ These are listed roughly in order of decreasing importance.
    the `mold` linker, as explained below.
 
 
-### Configuring `jj fix` to run `rustfmt`
-
-Run this in the jj repo:
-
-```shell
-jj config set --repo fix.tools.rustfmt '{ command = ["rustfmt", "+nightly"], patterns = ["glob:**/*.rs"] }'
-```
-
 ### Using `mold` for faster tests on Linux
 
 On a machine with a multi-core CPU, one way to speed up
